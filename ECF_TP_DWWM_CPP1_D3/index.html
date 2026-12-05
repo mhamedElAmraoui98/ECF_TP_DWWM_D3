@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accueil - Le Fil Sobre</title>
+<meta name="description" content="Un blog sur le numérique responsable : articles sur l’éco-conception, l’accessibilité et la sobriété.">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu principal</a>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14z"/><path d="M5 19l7-7"/></svg><span>Le Fil Sobre</span></a>
+    <nav class="nav-bureau" aria-label="Navigation principale"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    <details class="nav-mobile">
+      <summary><span class="ouvrir"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</span><span class="fermer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg> Fermer</span></summary>
+      <nav aria-label="Navigation principale (mobile)"><ul><li><a href="index.html" aria-current="page">Accueil</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    </details>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="conteneur">
+
+    <section class="hero" aria-labelledby="titre-accueil">
+      <h1 id="titre-accueil">Un numérique plus sobre, accessible à toutes et à tous</h1>
+      <p>Des conseils pratiques pour concevoir des sites légers, lisibles et durables.</p>
+      <a class="bouton" href="articles.html">Lire les derniers articles</a>
+    </section>
+
+    <section aria-labelledby="titre-bienvenue">
+      <h2 id="titre-bienvenue">Faisons connaissance</h2>
+      <form class="formulaire" data-bienvenue hidden>
+        <label for="prenom">Votre prénom</label>
+        <div class="ligne">
+          <input id="prenom" name="prenom" type="text" autocomplete="given-name" maxlength="30" required>
+          <button class="bouton" type="submit">Valider</button>
+        </div>
+        <p class="message" role="status" data-sortie></p>
+      </form>
+    </section>
+
+    <section aria-labelledby="titre-cat">
+      <h2 id="titre-cat">Parcourir par catégorie</h2>
+      <ul class="grille quatre"><li class="carte"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14z"/><path d="M5 19l7-7"/></svg><h3>Éco-conception</h3><p>Réduire le poids et l’énergie des sites.</p><a class="plus" href="articles.html?categorie=%C3%89co-conception">Voir les articles<span class="sr"> de la catégorie Éco-conception</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li class="carte"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v6m0 0l-3 5m3-5l3 5"/></svg><h3>Accessibilité</h3><p>Rendre chaque page utilisable par tous.</p><a class="plus" href="articles.html?categorie=Accessibilit%C3%A9">Voir les articles<span class="sr"> de la catégorie Accessibilité</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li class="carte"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg><h3>Matériel</h3><p>Réparer, prolonger, réemployer.</p><a class="plus" href="articles.html?categorie=Mat%C3%A9riel">Voir les articles<span class="sr"> de la catégorie Matériel</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li><li class="carte"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 7 9-7"/></svg><h3>Usages</h3><p>Des habitudes numériques plus sobres.</p><a class="plus" href="articles.html?categorie=Usages">Voir les articles<span class="sr"> de la catégorie Usages</span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></li></ul>
+    </section>
+
+    <section aria-labelledby="titre-recents">
+      <h2 id="titre-recents">Articles récents</h2>
+      <ul class="grille trois"><li class="carte"><span class="pastille">Éco-conception</span><h3><a href="article.html">Alléger une page web : cinq réflexes simples</a></h3><p>Images, polices, scripts : cinq gestes concrets pour réduire le poids d’une page sans sacrifier le confort de lecture.</p><p class="meta"><time datetime="2026-11-12">12 novembre 2026</time> · 5 min de lecture</p></li><li class="carte"><span class="pastille">Accessibilité</span><h3><a href="article.html">RGAA : par où commencer quand on débute ?</a></h3><p>Un premier tour d’horizon du référentiel : les critères essentiels à vérifier avant de publier une page.</p><p class="meta"><time datetime="2026-11-05">5 novembre 2026</time> · 6 min de lecture</p></li><li class="carte"><span class="pastille">Matériel</span><h3><a href="article.html">Réparer son smartphone plutôt que le remplacer</a></h3><p>Une grande partie de l’impact d’un appareil vient de sa fabrication : comment prolonger sa durée de vie.</p><p class="meta"><time datetime="2026-10-29">29 octobre 2026</time> · 4 min de lecture</p></li></ul>
+      <p style="margin-top:1.5rem"><a class="bouton secondaire" href="articles.html">Voir tous les articles</a></p>
+    </section>
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <p><strong>Le Fil Sobre</strong></p>
+      <p>Un blog sur le numérique responsable.</p>
+      <p>Site éco-conçu : polices du système, pas de vidéo, pas de photo décorative.</p>
+      <p>© 2026 Le Fil Sobre</p>
+    </div>
+    <nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+  </div>
+</footer>
+</body>
+</html>

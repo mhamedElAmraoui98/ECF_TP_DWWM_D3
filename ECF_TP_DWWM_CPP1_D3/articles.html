@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Articles - Le Fil Sobre</title>
+<meta name="description" content="Tous les articles du blog, filtrables par catégorie.">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu principal</a>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14z"/><path d="M5 19l7-7"/></svg><span>Le Fil Sobre</span></a>
+    <!-- Menu en ligne (ordinateur) -->
+    <nav class="nav-bureau" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html" aria-current="page">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    <details class="nav-mobile">
+      <summary><span class="ouvrir"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</span><span class="fermer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg> Fermer</span></summary>
+      <nav aria-label="Navigation principale (mobile)"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html" aria-current="page">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    </details>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="conteneur">
+<nav class="ariane" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li aria-current="page">Articles</li></ol></nav>
+    <section class="hero" aria-labelledby="titre-liste">
+      <h1 id="titre-liste">Tous les articles</h1>
+      <p>Des conseils pour un numérique plus sobre, accessible et durable. Choisissez une catégorie pour ne voir que les articles qui vous intéressent.</p>
+    </section>
+    <form class="formulaire" data-filtre hidden>
+      <label for="categorie">Filtrer par catégorie</label>
+      <div class="ligne"><select id="categorie" name="categorie"><option value="">Toutes les catégories</option><option value="Éco-conception">Éco-conception</option><option value="Accessibilité">Accessibilité</option><option value="Matériel">Matériel</option><option value="Usages">Usages</option></select></div>
+      <p class="message" role="status" data-etat></p>
+    </form>
+    <ul class="liste-articles" data-liste-articles><li data-categorie="Éco-conception"><span class="pastille">Éco-conception</span><h2><a href="article.html">Alléger une page web : cinq réflexes simples</a></h2><div id="corps-1" data-corps><p>Images, polices, scripts : cinq gestes concrets pour réduire le poids d’une page sans sacrifier le confort de lecture.</p><p class="meta"><time datetime="2026-11-12">12 novembre 2026</time> · 5 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Alléger une page web : cinq réflexes simples</span></a></div></li><li data-categorie="Accessibilité"><span class="pastille">Accessibilité</span><h2><a href="article.html">RGAA : par où commencer quand on débute ?</a></h2><div id="corps-2" data-corps><p>Un premier tour d’horizon du référentiel : les critères essentiels à vérifier avant de publier une page.</p><p class="meta"><time datetime="2026-11-05">5 novembre 2026</time> · 6 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : RGAA : par où commencer quand on débute ?</span></a></div></li><li data-categorie="Éco-conception"><span class="pastille">Éco-conception</span><h2><a href="article.html">Pourquoi les images pèsent souvent plus lourd que le texte</a></h2><div id="corps-3" data-corps><p>Un texte se compresse très bien, une photo beaucoup moins. Comment choisir le bon format et la bonne taille.</p><p class="meta"><time datetime="2026-11-03">3 novembre 2026</time> · 4 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Pourquoi les images pèsent souvent plus lourd que le texte</span></a></div></li><li data-categorie="Matériel"><span class="pastille">Matériel</span><h2><a href="article.html">Réparer son smartphone plutôt que le remplacer</a></h2><div id="corps-4" data-corps><p>Une grande partie de l’impact d’un appareil vient de sa fabrication : comment prolonger sa durée de vie.</p><p class="meta"><time datetime="2026-10-29">29 octobre 2026</time> · 4 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Réparer son smartphone plutôt que le remplacer</span></a></div></li><li data-categorie="Éco-conception"><span class="pastille">Éco-conception</span><h2><a href="article.html">Les polices système : une économie discrète</a></h2><div id="corps-5" data-corps><p>Utiliser les polices déjà présentes sur l’appareil évite un téléchargement et accélère l’affichage.</p><p class="meta"><time datetime="2026-10-22">22 octobre 2026</time> · 3 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Les polices système : une économie discrète</span></a></div></li><li data-categorie="Usages"><span class="pastille">Usages</span><h2><a href="article.html">Vider sa boîte mail : geste utile ou symbolique ?</a></h2><div id="corps-6" data-corps><p>Les courriels stockés consomment peu, mais quelques habitudes simples limitent vraiment les envois inutiles.</p><p class="meta"><time datetime="2026-10-19">19 octobre 2026</time> · 4 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Vider sa boîte mail : geste utile ou symbolique ?</span></a></div></li><li data-categorie="Éco-conception"><span class="pastille">Éco-conception</span><h2><a href="article.html">Vidéo en lecture automatique : pourquoi s’en passer</a></h2><div id="corps-7" data-corps><p>Lancer une vidéo sans la demander transfère des données que personne n’a réclamées. Les alternatives plus sobres.</p><p class="meta"><time datetime="2026-10-15">15 octobre 2026</time> · 4 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Vidéo en lecture automatique : pourquoi s’en passer</span></a></div></li><li data-categorie="Accessibilité"><span class="pastille">Accessibilité</span><h2><a href="article.html">Naviguer au clavier : tester sa page en cinq minutes</a></h2><div id="corps-8" data-corps><p>Tab, Entrée, Échap : un test rapide pour repérer les liens et boutons que l’on ne peut pas atteindre sans souris.</p><p class="meta"><time datetime="2026-10-08">8 octobre 2026</time> · 5 min de lecture</p><a href="article.html">Lire l’article<span class="sr"> : Naviguer au clavier : tester sa page en cinq minutes</span></a></div></li></ul>
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <p><strong>Le Fil Sobre</strong></p>
+      <p>Un blog sur le numérique responsable.</p>
+      <p>Site éco-conçu : polices du système, pas de vidéo, pas de photo décorative.</p>
+      <p>© 2026 Le Fil Sobre</p>
+    </div>
+    <nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+  </div>
+</footer>
+</body>
+</html>

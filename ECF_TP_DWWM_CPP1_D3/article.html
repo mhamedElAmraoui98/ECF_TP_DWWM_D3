@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alléger une page web : cinq réflexes simples - Le Fil Sobre</title>
+<meta name="description" content="Cinq réflexes concrets pour alléger une page web sans dégrader le confort de lecture.">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<a class="evitement" href="#contenu">Aller au contenu principal</a>
+
+<header class="entete">
+  <div class="conteneur">
+    <a class="logo" href="index.html"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#17603a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-14 14z"/><path d="M5 19l7-7"/></svg><span>Le Fil Sobre</span></a>
+    <!-- Menu en ligne (ordinateur) -->
+    <nav class="nav-bureau" aria-label="Navigation principale"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html" aria-current="page">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    <details class="nav-mobile">
+      <summary><span class="ouvrir"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg> Menu</span><span class="fermer"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg> Fermer</span></summary>
+      <nav aria-label="Navigation principale (mobile)"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html" aria-current="page">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+    </details>
+  </div>
+</header>
+
+<main id="contenu">
+  <div class="conteneur">
+<nav class="ariane" aria-label="Fil d'Ariane"><ol><li><a href="index.html">Accueil</a></li><li><a href="articles.html">Éco-conception</a></li><li aria-current="page">Alléger une page web</li></ol></nav>
+    <article class="article">
+      <span class="pastille">Éco-conception</span>
+      <h1>Alléger une page web : cinq réflexes simples</h1>
+      <p class="meta">Publié le <time datetime="2026-11-12">12 novembre 2026</time> · par l’équipe du Fil Sobre · 5 min de lecture</p>
+
+      <figure class="illustration"><svg role="img" aria-labelledby="alt-illu" viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg"><title id="alt-illu">Schéma d’une page web légère : un titre, quelques lignes de texte et une seule image.</title><rect x="30" y="20" width="260" height="140" rx="10" fill="#fff" stroke="#17603a" stroke-width="3"/><rect x="50" y="40" width="110" height="10" rx="3" fill="#17603a"/><path d="M50 70h120M50 88h100M50 106h80" stroke="#17603a" stroke-width="3" stroke-linecap="round"/><rect x="190" y="68" width="76" height="62" rx="6" fill="none" stroke="#17603a" stroke-width="3"/><path d="M196 122l22-26 14 14 10-10 20 22" fill="none" stroke="#17603a" stroke-width="3" stroke-linejoin="round"/></svg>
+        <figcaption>Une page allégée : un titre, du texte et une seule image optimisée.</figcaption>
+      </figure>
+
+      <p>Une page web légère se charge plus vite, consomme moins d’énergie sur l’appareil comme sur le réseau, et reste utilisable avec une connexion lente. Bonne nouvelle : quelques réflexes suffisent souvent pour obtenir l’essentiel du gain.</p>
+
+      <h2>Pourquoi alléger une page ?</h2>
+      <p>Chaque octet transféré mobilise des serveurs, des réseaux et un appareil. En réduisant ce qui est envoyé, on diminue l’énergie nécessaire à l’affichage et on améliore le confort de lecture de toutes et tous, y compris sur un vieux téléphone ou une connexion mobile saturée.</p>
+
+      <h2>Les cinq réflexes</h2>
+      <ol>
+        <li><strong>Images adaptées.</strong> Redimensionnez-les à la taille affichée et préférez un format moderne comme WebP ou AVIF.</li>
+        <li><strong>Polices système.</strong> Elles sont déjà installées : aucun fichier de police à télécharger.</li>
+        <li><strong>Chargement différé.</strong> Ne chargez les images hors écran qu’au moment où l’on s’en approche.</li>
+        <li><strong>Scripts en nombre limité.</strong> Chaque script tiers ajoute du poids et des requêtes : gardez le strict nécessaire.</li>
+        <li><strong>Mise en cache.</strong> Demandez au navigateur de conserver les fichiers qui changent peu, pour éviter de les retélécharger.</li>
+      </ol>
+
+      <h2>Par où commencer ?</h2>
+      <p>Mesurez d’abord le poids de votre page la plus visitée, puis appliquez un réflexe à la fois. Vérifiez à chaque étape que le contenu reste lisible et accessible : alléger ne doit jamais dégrader l’expérience.</p>
+      <p><a class="bouton secondaire" href="articles.html">Retour à la liste des articles</a></p>
+    </article>
+
+    <section aria-labelledby="titre-meme-cat">
+      <h2 id="titre-meme-cat">Dans la même catégorie</h2>
+      <ul class="grille deux"><li class="carte"><span class="pastille">Éco-conception</span><h3><a href="article.html">RGAA : par où commencer quand on débute ?</a></h3><p class="meta"><time datetime="2026-11-05">5 novembre 2026</time> · 6 min de lecture</p></li><li class="carte"><span class="pastille">Éco-conception</span><h3><a href="article.html">Pourquoi les images pèsent souvent plus lourd que le texte</a></h3><p class="meta"><time datetime="2026-11-03">3 novembre 2026</time> · 4 min de lecture</p></li></ul>
+    </section>
+  </div>
+</main>
+
+<footer class="pied">
+  <div class="conteneur">
+    <div>
+      <p><strong>Le Fil Sobre</strong></p>
+      <p>Un blog sur le numérique responsable.</p>
+      <p>Site éco-conçu : polices du système, pas de vidéo, pas de photo décorative.</p>
+      <p>© 2026 Le Fil Sobre</p>
+    </div>
+    <nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="articles.html">Articles</a></li><li><a href="a-propos.html">À propos</a></li></ul></nav>
+  </div>
+</footer>
+</body>
+</html>

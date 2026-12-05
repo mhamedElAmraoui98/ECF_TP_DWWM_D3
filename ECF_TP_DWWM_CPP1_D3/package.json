@@ -1,0 +1,8 @@
+{
+  "name": "fil-sobre",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blog éco-conçu Le Fil Sobre - devoir 3 (JavaScript et tests)",
+  "scripts": { "test": "node --test tests/tests.js" },
+  "devDependencies": { "jsdom": "^31.0.1" }
+}
